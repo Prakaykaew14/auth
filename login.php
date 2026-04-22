@@ -130,7 +130,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
   <div class="divider">หรือ</div>
   <a href="register.php" class="link-btn">📝 สมัครสมาชิกใหม่</a>
-  <p class="hint">Admin: admin@system.com / admin1234</p>
+  <p class="hint">Admin: admin@system.com / admin1234 5678</p>
 </div>
 </body>
 </html>
